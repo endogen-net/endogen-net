@@ -28,6 +28,6 @@ I decide which contributions to incorporate into my projects.
 
 ### Views on AI
 
-I won't ever touch source code again. I'm all in on AI.
+I likely will never read and write source code again. I'm all in on AI.
 
 My role is to define the architecture, reason about design decisions, and evaluate how the resulting system behaves. I leave reading and writing the implementation to AI.
