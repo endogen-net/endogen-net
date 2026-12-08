@@ -1,6 +1,6 @@
 ## Hi there 🛠️
 
-I am the developer of [Matkalkyl.se](https://matkalkyl.se), a Swedish food-tracking website written in PHP, which I've maintained since 2009.
+I am the developer of [Matkalkyl.se](https://matkalkyl.se), a Swedish food-tracking website written in PHP, which I've maintained since 2009 currently under upgrading.
 
 Computers and programming have been recurring personal interests of mine since the early 1990s. I've worked on a variety of projects, primarily for my own enjoyment.
 
@@ -15,7 +15,6 @@ My repositories reflect software built the way I like it.
 ### Projects
 
 - [MRC – Model Runtime Components](https://github.com/endogen-net/mrc) — Modular infrastructure for AI model interaction.
-- [Matkalkyl.se](https://matkalkyl.se) — A Swedish food-tracking website I've developed since 2009.
 - [Endogen.net](https://endogen.net) — Where I'm developing Matkalkyl 2, the successor to Matkalkyl.
 
 ### Contributions
